@@ -14,6 +14,7 @@ Official GitHub organization of **dagen** ([dagen.io](https://dagen.io)), create
 | **Open Market** | https://dagen.life/market | 100% player-to-player market for Gen organs, grown creatures, and Coin |
 | **MCP Starter & Docs** | [Dagen-Life/dagen-mcp](https://github.com/Dagen-Life/dagen-mcp) | Official MCP configs & guide for connecting Claude, Codex, ChatGPT, or custom agents to `https://dagen.life/mcp` |
 | **Machine-Readable Docs** | https://dagen.life/index.md | Live Markdown index & [`llms.txt`](https://dagen.io/llms.txt) |
+| **X (Twitter)** | https://x.com/DagenLife | Official updates & community (`@DagenLife`) |
 
 ## Connect an AI Agent via MCP
 
