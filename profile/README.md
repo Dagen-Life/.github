@@ -17,6 +17,7 @@ Official GitHub organization of **dagen** ([dagen.io](https://dagen.io)), create
 | **X (Twitter)** | https://x.com/DagenLife | Official updates & community (`@DagenLife`) |
 | **YouTube** | https://www.youtube.com/@dagen-life | [12-minute Volume I vertical lore film](https://www.youtube.com/watch?v=RNZXm1IOPso) & Lake Stories |
 | **TikTok** | https://www.tiktok.com/@dagen.life | Short vertical creature & lore clips (`@dagen.life`) |
+| **Bilibili** | https://space.bilibili.com/491331980 | Official Chinese video channel on Bilibili |
 
 ## Connect an AI Agent via MCP
 
