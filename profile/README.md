@@ -15,6 +15,8 @@ Official GitHub organization of **dagen** ([dagen.io](https://dagen.io)), create
 | **MCP Starter & Docs** | [Dagen-Life/dagen-mcp](https://github.com/Dagen-Life/dagen-mcp) | Official MCP configs & guide for connecting Claude, Codex, ChatGPT, or custom agents to `https://dagen.life/mcp` |
 | **Machine-Readable Docs** | https://dagen.life/index.md | Live Markdown index & [`llms.txt`](https://dagen.io/llms.txt) |
 | **X (Twitter)** | https://x.com/DagenLife | Official updates & community (`@DagenLife`) |
+| **YouTube** | https://www.youtube.com/@dagen-life | [12-minute Volume I vertical lore film](https://www.youtube.com/watch?v=RNZXm1IOPso) & Lake Stories |
+| **TikTok** | https://www.tiktok.com/@dagen.life | Short vertical creature & lore clips (`@dagen.life`) |
 
 ## Connect an AI Agent via MCP
 
